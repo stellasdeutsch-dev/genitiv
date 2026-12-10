@@ -148,10 +148,10 @@ section{position:relative;z-index:1;padding-block:52px;scroll-margin-top:56px}
 @media (min-width:900px){.hfoot{grid-template-columns:1.2fr 1fr;align-items:end}}
 
 /* posters (story cards, Space Of Kin style) */
-.feed{display:grid;grid-auto-flow:column;grid-auto-columns:min(86%,380px);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px var(--gut) 18px;margin:26px calc(var(--gut)*-1) 0;scrollbar-width:none}
-.feed::-webkit-scrollbar{display:none}
-@media (min-width:1000px){.feed{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);overflow:visible;margin-inline:0;padding-inline:0}}
-.pst{scroll-snap-align:center;display:flex;flex-direction:column;background:var(--pb,var(--clay));color:var(--ink);box-shadow:0 18px 30px -24px rgba(0,0,0,.5)}
+.feed{display:grid;grid-template-columns:1fr;gap:12px;padding:4px 0 18px;margin:26px 0 0}
+@media (min-width:640px){.feed{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1000px){.feed{grid-template-columns:repeat(3,1fr)}}
+.pst{display:flex;flex-direction:column;background:var(--pb,var(--clay));color:var(--ink);box-shadow:0 18px 30px -24px rgba(0,0,0,.5)}
 .pst .pt{background:var(--pt,var(--sky));padding:18px 18px 20px;text-align:center;font:500 var(--t-xs)/1.35 var(--f-sans)}
 .pst .body{background:var(--card);padding:18px;flex:1}
 .pst .body p{margin:0 0 9px;font-size:var(--t-base);line-height:1.5}
@@ -348,7 +348,7 @@ html:not(.gs) .track{animation:mq 30s linear infinite}
 .rx .l mark{background:var(--sky);padding:0 3px;transition:background .3s}
 .reg.w .rx .l mark{background:var(--rose)}
 .rx .ru{font-size:var(--t-sm);color:var(--mute);margin-top:4px}
-.box{margin-top:14px;background:var(--leaf);color:#fff;padding:16px 16px}
+.box{margin-top:14px;background:#2A845E;color:#fff;padding:16px 16px}
 .box h4{margin:0 0 6px;font:500 var(--t-md)/1.1 var(--f-sans);letter-spacing:-.03em}
 .box p{margin:0 0 6px;font-size:var(--t-sm)}
 
@@ -531,8 +531,7 @@ footer{padding:28px 0 90px;font-size:var(--t-xs);color:var(--mute)}
 .sylc span{font:500 var(--t-xs)/1.25 var(--f-sans);display:block;max-width:92px}
 .gb{margin-top:22px;background:var(--card);border:1px solid var(--line);padding:14px 12px 16px}
 .gbl{display:flex;justify-content:space-between;font:500 var(--t-xs)/1 var(--f-sans);color:var(--mute);margin:4px 0 8px}
-.gbrow{display:flex;gap:6px;overflow-x:auto;margin:0 -12px 12px;padding:2px 12px 4px;scrollbar-width:none}
-.gbrow::-webkit-scrollbar{display:none}
+.gbrow{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px;padding:2px 0 4px}
 .gbrow button{flex:none;display:inline-flex;align-items:center;gap:6px;border:1.2px solid var(--ink);background:transparent;border-radius:999px;padding:8px 12px;font:500 var(--t-sm)/1 var(--f-sans);transition:background .2s,color .2s}
 .gbrow button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
 .gbrow button .ic{font-size:15px}
@@ -777,7 +776,7 @@ h1,h2,h3,h4,h5,.h,.lede,.end,.tres,.qq,.score{text-wrap:balance;hyphens:manual;-
         </div>
         <div class="pb" style="background:var(--rose)"><b>Genitiv</b><div class="svc"><span>2 / 3</span><span>Wien · 3. Stock</span></div></div>
       </article>
-      <article class="pst" style="--pt:var(--leaf);--pb:var(--sky)">
+      <article class="pst" style="--pt:#2A845E;--pb:var(--sky)">
         <div class="pt" style="color:#fff">Розовый. С корзинкой.</div>
         <div class="body">
           <p>Розовый велосипед с корзинкой был его.</p>
@@ -1795,7 +1794,6 @@ function genInit(){
       var x = T[ti], o = O[oi];
       $$('button', gT).forEach(function(b){ b.setAttribute('aria-pressed', +b.dataset.t === ti); });
       $$('button', gO).forEach(function(b){ b.setAttribute('aria-pressed', +b.dataset.o === oi); });
-      [[gT, ti, 't'],[gO, oi, 'o']].forEach(function(z){ var b = $('[data-' + z[2] + '="' + z[1] + '"]', z[0]); if(b) z[0].scrollTo({left:Math.max(0, b.offsetLeft - 12), behavior: reduce ? 'auto' : 'smooth'}); });
       $('#gbIT use').setAttribute('href', '#i-' + x[2]); $('#gbIO use').setAttribute('href', '#i-' + o.ic);
       $('#gbDe').innerHTML = x[0] + ' <span class="ga">' + o.a + '</span> ' + o.s + '<span class="gt">' + o.t + '</span>';
       $('#gbSay').dataset.say = x[0] + ' ' + o.a + ' ' + o.s + o.t;
