@@ -589,6 +589,149 @@ h1,h2,h3,h4,h5,.h,.lede,.end,.tres,.qq,.score{text-wrap:balance;hyphens:manual;-
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 
+<style data-polish>
+/* contrast */
+:root{--mute:#5F5B53;--clay-d:#A8430C}
+.quiz .mk{color:var(--ink)}
+.lane.rev small{color:var(--clay-d)}
+.lab.l2{background:var(--clay-d)}
+.tn.miss{opacity:.68}.tree .tq small{opacity:.85}.no{color:rgba(255,255,255,.6)}.mach small{opacity:.9}
+.build,.pt[style*="#fff"],.pt[style*="#fff"]+.mid,.pt[style*="#fff"]+.mid *{--leaf:var(--deep)}
+.ap .pt[style*="#fff"],.ap .pt[style*="#fff"]+.mid{background:var(--deep)}
+.build{background:var(--deep)}
+.sw small,.chip small{opacity:1}
+.qo button.ok{background:var(--deep)}.qo button.bad{background:var(--clay-d)}
+.nx s{opacity:.8}.qn,.quiz .shead .r{color:#B9B4A8}
+.card .f small,.stop span{font-size:14px}
+
+/* whole words, headings that hold together */
+p,li,dd,.cap,.nru,.rru,.mru,.fcap2,.cnote,.gbru{hyphens:manual;-webkit-hyphens:manual}
+@media (max-width:480px){.h:not(.s) .mk{font-size:min(1em,9.1vw)}.anat .aw{font-size:13.4vw}}
+
+/* tap targets */
+.seg button,.nbtn button,.rbtns button,.gbrow button,.ctrl button,a.tag,button.tag{min-height:44px}
+.ctrl button{width:44px;height:44px;flex:none}
+.say{position:relative;width:34px;height:34px}.say::after{content:"";position:absolute;inset:-6px;border-radius:50%}
+.stop:hover .tile .ic{scale:1.12}.stop .tile .ic{transition:scale .25s}
+
+/* the machine: words used to freeze half under it, their shift is now owned by css alone */
+.fout .fc{transform:none!important;translate:-34% 0!important;scale:.8!important;transition:translate .55s cubic-bezier(.3,1.5,.5,1),scale .55s cubic-bezier(.3,1.5,.5,1),opacity .3s,background .3s}
+.fout .fc.on{translate:0 0!important;scale:1!important}
+
+/* the owner's tag travels along the thread to the thing */
+.stage .thread{transition-duration:.6s}
+.stage.linked .thread{transition-delay:0s}
+.sc-tag{min-width:26px;text-align:center}
+.stage .tote{transform-origin:50% 0}
+
+@media (min-width:760px){
+  .ilist,.lanes{max-width:none;grid-template-columns:1fr 1fr;gap:12px}
+  .ilist li,.lane{padding:16px}
+  .vword{font-size:104px}
+  .stage{height:360px}
+  .tote{left:17%}.sc-own{right:17%}.thread{left:calc(17% + 124px);right:calc(17% + 96px)}
+  .copy{font-size:18px}.copy p{font-size:18px}
+  .cap{min-height:0}
+  .eb{padding:26px}
+}
+@media (min-width:1000px){
+  .sheet{align-self:center}
+  .crow{padding:11px 0;font-size:16px}
+}
+@media (prefers-reduced-motion:no-preference){
+  .qo button.ok{animation:gn-ok .45s cubic-bezier(.22,1,.36,1)}
+  .qo button.bad{animation:gn-no .4s ease-in-out}
+}
+@keyframes gn-ok{40%{scale:1.04}}
+@keyframes gn-no{20%,60%{translate:-6px 0}40%,80%{translate:6px 0}}
+.topbar .tag{min-height:36px;position:relative}.topbar .tag::after{content:"";position:absolute;inset:-6px}
+@media (max-width:480px){.ctrl{gap:7px;padding:12px 10px}.dots i{width:14px}.ctrl button.pl{padding:0 13px}}
+/* == phone first == */
+:root{--lt:url(../media/tx-linen.webp) 0 0/300px;--ln:linear-gradient(rgba(244,241,232,.35),rgba(244,241,232,.35)),url(../media/tx-linen.webp) 0 0/300px;--kr:url(../media/tx-kraft.webp) 0 0/256px;--out:cubic-bezier(.22,1,.36,1);--tg:#F3E3C4}
+body{background:var(--ln),var(--paper)}
+.topbar{background:var(--paper)}.topbar .tag{min-height:44px}
+.svc,.shead,.tag,.stop span,.htag,.htag small,.pst .pt,.ap .pt,.lab,.fcol h5,.no,.tree .tq small,.sw small,.sw span,.mlabels,.fab h5,.sheet h4{font-size:14px}
+.btn{min-height:54px;font-size:16px}.btn:active,.seg button:active,.nbtn button:active,.rbtns button:active,.gbrow button:active,.ctrl button:active,.say:active,.qo button:active{scale:.96}
+.say{width:44px;height:44px}.say::after{inset:-2px}.say svg{width:16px;height:16px}
+.copy p,.pst .body p{font-size:18px}
+
+/* paper tags on a string */
+.htag{background:var(--kr),var(--tg);border-radius:9px 9px 3px 3px;padding:19px 11px 8px;font-size:15px;box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 9px 12px -6px rgba(20,12,0,.6)}
+.htag::before{height:26px;top:-19px;width:1.5px;background:#fff;box-shadow:.5px 0 0 rgba(0,0,0,.55)}
+.htag::after{width:9px;height:9px;left:calc(50% - 4.5px);top:5px;background:#5B4A33;box-shadow:0 0 0 2.5px #C98A4B}
+.htag small{font-size:13px;margin-top:3px;color:#5A4C36}
+.htag .own{color:#A8430C}
+
+/* first screen: grandma's room, everything in it is somebody's */
+.hero{padding-top:0;padding-bottom:28px}
+.hcard{margin-inline:calc(var(--gut)*-1);padding:0;background:#3A2A1C}
+.hcard>.svc{position:absolute;left:16px;right:16px;top:14px;z-index:4}.hcard>.svc span{background:var(--ink);color:#fff;padding:5px 9px 6px}
+.still{height:min(384px,46svh)}
+.lamp,.pillows,.bottles,.table{display:none!important}
+.room{position:absolute;inset:0;overflow:hidden}
+.room img{position:absolute;height:112%;top:-6%;width:auto;max-width:none;aspect-ratio:1000/563;left:-62%}
+#tLamp{left:51%!important;top:35%!important}
+#tPil{left:11%!important;top:50%!important;bottom:auto!important}
+#tBot{left:3%!important;right:auto!important;top:77%!important}
+#tCrate{left:auto!important;right:3%!important;bottom:4%!important}
+.crate{left:auto;right:7%;bottom:7%;width:122px;border-radius:7px;background:radial-gradient(circle,rgba(120,30,70,.28) 30%,transparent 33%) 6px 8px/14px 14px,var(--lt),var(--rose);box-shadow:inset 0 -9px 0 rgba(120,30,70,.16),inset 0 2px 0 rgba(255,255,255,.5),0 14px 14px -8px rgba(0,0,0,.75)}
+.wm{margin:12px 0 0 -.03em;font-size:clamp(76px,26.4vw,330px);line-height:.98}
+.hero .wrap{display:flex;flex-direction:column}
+.hfoot{margin-top:4px;gap:0}.hfoot>div:first-child{display:flex;flex-direction:column-reverse;align-items:flex-start;gap:12px}
+.hfoot .lede{margin:8px 0 0;font-size:20px;line-height:1.35}
+.hfoot .btns{margin-top:16px;display:grid;grid-template-columns:1.6fr 1fr}.hfoot .btn{padding:0 10px;min-height:58px;border-radius:12px}
+.hero .svc.rule{order:3;margin-top:26px}
+
+/* story: one bicycle, three tags */
+.pst{box-shadow:0 1px 0 rgba(0,0,0,.18),0 22px 26px -20px rgba(40,26,8,.75)}
+.pst .pt,.pst .pb{background-image:url(../media/tx-linen.webp);background-size:300px}
+.pbk{position:relative;overflow:hidden;aspect-ratio:3/2;background:#8C7B66}
+.pbk img{position:absolute;inset:-4% 0 0;width:100%;height:108%;object-fit:cover;max-width:none}
+.pbk svg{position:absolute;inset:-4% 0 0;width:100%;height:108%}
+.pbk .htag{left:50%;top:54%;font-size:17px;padding:22px 14px 11px}
+.pst:nth-child(2) .pbk img,.pst:nth-child(2) .pbk svg{transform:scale(1.35);transform-origin:32% 36%}
+.pst:nth-child(3) .pbk img,.pst:nth-child(3) .pbk svg{transform:scale(1.18);transform-origin:70% 60%}
+.pst:nth-child(2) .pbk .htag{left:46%;top:47%}
+.pst .pb b{font-size:46px}
+.feed{gap:22px}
+
+/* route: boxes on wooden shelves */
+.route{gap:26px 0;margin-top:26px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.stop{padding-inline:5px;position:relative;gap:24px}
+.stop .tile{overflow:visible;border-radius:4px 4px 1px 1px;background:var(--lt),var(--c,var(--sky));box-shadow:inset 0 17px 0 rgba(20,20,20,.07),inset 0 18.5px 0 rgba(20,20,20,.16),inset 0 1px 0 rgba(255,255,255,.55),inset -9px 0 12px -8px rgba(0,0,0,.25)}
+.stop .tile::after{content:"";position:absolute;left:-5px;right:-5px;top:100%;height:14px;background:url(../media/board.webp) 0 50%/300px,var(--wood);box-shadow:inset 0 2px 0 rgba(255,235,205,.6),inset 0 -3px 0 rgba(70,38,12,.4),0 12px 10px -6px rgba(50,30,8,.42);z-index:1}
+.stop .tile em{left:8px;bottom:7px;font-size:22px}
+.stop span{text-align:center;font-size:14.5px;margin-inline:-6px;letter-spacing:-.02em}.stop:active .tile .ic{scale:.88}
+.stop:hover .tile{translate:none}
+
+/* paper stock on every printed block */
+.scene,.fab,.build,.lane,.ilist li,.eb,.merge,.rain{box-shadow:0 14px 18px -16px rgba(50,30,8,.5)}
+.anat,.fab,.lane,.eb,.merge,.cap,.scene,.ilist li{background-image:url(../media/tx-linen.webp);background-size:300px}
+.ap{box-shadow:0 16px 16px -14px rgba(40,26,8,.55)}
+.ap .pt,.ap .mid,.ap .pb,.sw,.nm,.card .f{background-image:url(../media/tx-linen.webp);background-size:300px}
+.sw{border-radius:3px;box-shadow:0 8px 9px -7px rgba(40,26,8,.6)}
+.tote{background:var(--lt),linear-gradient(var(--leaf) 0 47%,var(--sky) 47%)}
+.stage{background:url(../media/board.webp) 0 70%/420px 13px repeat-x,linear-gradient(transparent 70%,var(--paper-2) 70%)}
+.sc-tag{font-size:15px}
+.fc{border-radius:3px;font-size:16px}
+.band{height:160px}.band .lbl{background-image:url(../media/tx-linen.webp);background-size:300px}
+.qo button{min-height:62px;border-radius:8px;background-image:url(../media/tx-linen.webp);background-size:300px;box-shadow:0 4px 0 rgba(255,255,255,.22)}
+.sheet{background:url(../media/tx-kraft.webp) 0 0/256px,var(--card)}
+.crow{font-size:15.5px;grid-template-columns:37% 1fr}
+
+@media (max-width:374px){.hfoot .btns{grid-template-columns:1fr}.htag{font-size:14px}.stop span{font-size:13px}}
+@media (min-width:760px){
+  .route{gap:34px 0;grid-template-columns:repeat(6,minmax(0,1fr))}
+  .hcard{margin-inline:0;margin-top:22px}
+  .still{height:auto;aspect-ratio:1000/452}
+  .room img{width:100%;height:auto;left:0;top:-13%}
+  #tLamp{left:72%!important;top:32%!important}#tPil{left:46.5%!important;top:52%!important}#tBot{left:35%!important;top:73%!important}#tCrate{right:4%!important;bottom:5%!important}
+  .crate{width:17%;right:4.5%;bottom:6%}.still .htag{font-size:19px;padding:24px 15px 11px}.still .htag small{font-size:15px}
+  .wm{font-size:clamp(76px,20vw,300px);margin-top:18px}
+  .hfoot .btns{display:flex}.hfoot .btn{padding:0 28px}.hfoot .lede{font-size:26px}
+}
+/* == end phone first == */
+</style>
 </head>
 <body>
 
@@ -742,6 +885,7 @@ h1,h2,h3,h4,h5,.h,.lede,.end,.tres,.qq,.score{text-wrap:balance;hyphens:manual;-
     <div class="hcard">
       <div class="svc"><span>Обращаться бережно.</span><span>Чужие вещи</span></div>
       <div class="still" id="still" aria-hidden="true">
+        <div class="room"><img src="../media/room.webp" alt="" width="1000" height="563" decoding="async" fetchpriority="high"></div>
         <div class="obj lamp" id="oLamp"><i></i><b></b><em></em></div>
         <div class="htag" id="tLamp" style="left:calc(34% - 12px);top:clamp(100px,29vw,190px)">die Lampe der Oma<small>лампа бабушки</small></div>
         <div class="obj pillows" id="oPil"><div class="pillow"></div><div class="pillow"></div><div class="pillow"></div></div>
@@ -776,6 +920,7 @@ h1,h2,h3,h4,h5,.h,.lede,.end,.tres,.qq,.score{text-wrap:balance;hyphens:manual;-
     <div class="feed">
       <article class="pst" style="--pt:var(--sky);--pb:var(--clay)">
         <div class="pt">Соседи, велосипеды<br>и один падеж</div>
+        <div class="pbk" aria-hidden="true"><img src="../media/bike.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><svg viewBox="0 0 720 480" preserveAspectRatio="xMidYMid slice"><g transform="translate(196 118) rotate(4)"><path d="M0 0H92L80 62H12Z" fill="#C4934F"/><path d="M4 14H88M7 28H85M9 42H83M11 54H81" stroke="#8A5C26" stroke-width="3"/><path d="M14 0L22 62M30 0L34 62M46 0V62M62 0L58 62M78 0L70 62" stroke="#E7C48C" stroke-width="3"/><rect x="-4" y="-5" width="100" height="10" rx="5" fill="#A87635"/></g></svg><div class="htag">von Ihrer Enkelin?</div></div>
         <div class="body">
           <p>У меня был сосед. Херр Бауэр. Семьдесят лет, тапки, газета.</p>
           <p>Встречаю его у подъезда. У подъезда стоит велосипед. Розовый. С корзинкой.</p>
@@ -785,6 +930,7 @@ h1,h2,h3,h4,h5,.h,.lede,.end,.tres,.qq,.score{text-wrap:balance;hyphens:manual;-
       </article>
       <article class="pst" style="--pt:var(--paper-2);--pb:var(--sun)">
         <div class="pt">Handle with care.</div>
+        <div class="pbk" aria-hidden="true"><img src="../media/bike.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><svg viewBox="0 0 720 480" preserveAspectRatio="xMidYMid slice"><g transform="translate(196 118) rotate(4)"><path d="M0 0H92L80 62H12Z" fill="#C4934F"/><path d="M4 14H88M7 28H85M9 42H83M11 54H81" stroke="#8A5C26" stroke-width="3"/><path d="M14 0L22 62M30 0L34 62M46 0V62M62 0L58 62M78 0L70 62" stroke="#E7C48C" stroke-width="3"/><rect x="-4" y="-5" width="100" height="10" rx="5" fill="#A87635"/></g></svg><div class="htag">meiner Enkelin</div></div>
         <div class="body">
           <p>Херр Бауэр поправляет очки. Говорит, <span class="de">meiner Enkelin.</span></p>
           <p>Говорю, что? Говорит, <span class="de">das Fahrrad meiner Enkelin. Genitiv, junger Mann.</span></p>
@@ -795,6 +941,7 @@ h1,h2,h3,h4,h5,.h,.lede,.end,.tres,.qq,.score{text-wrap:balance;hyphens:manual;-
       </article>
       <article class="pst" style="--pt:#2A845E;--pb:var(--sky)">
         <div class="pt" style="color:#fff">Розовый. С корзинкой.</div>
+        <div class="pbk" aria-hidden="true"><img src="../media/bike.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><svg viewBox="0 0 720 480" preserveAspectRatio="xMidYMid slice"><g transform="translate(196 118) rotate(4)"><path d="M0 0H92L80 62H12Z" fill="#C4934F"/><path d="M4 14H88M7 28H85M9 42H83M11 54H81" stroke="#8A5C26" stroke-width="3"/><path d="M14 0L22 62M30 0L34 62M46 0V62M62 0L58 62M78 0L70 62" stroke="#E7C48C" stroke-width="3"/><rect x="-4" y="-5" width="100" height="10" rx="5" fill="#A87635"/></g></svg><div class="htag">des Herrn Bauer</div></div>
         <div class="body">
           <p>Розовый велосипед с корзинкой был его.</p>
           <p>По вторникам он ездит на нём в Spar.</p>
@@ -1892,5 +2039,62 @@ function genInit(){
 if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', genInit); else genInit();
 </script>
 
+<script data-polish>
+(function(){
+  /* step 4: the owner writes his name on a tag, it slides along the thread and hangs on the bag */
+  var stage = document.getElementById('stage'), tag = document.getElementById('scTag'), art = document.getElementById('scArt'), tail = document.getElementById('scTail');
+  if(!stage || !tag || !window.MutationObserver || matchMedia('(prefers-reduced-motion: reduce)').matches || !tag.animate) return;
+  var own = stage.querySelector('.sc-own i'), bag = stage.querySelector('.tote'), OUT = 'cubic-bezier(.22,1,.36,1)', on = stage.classList.contains('linked');
+  function mid(e){ var r = e.getBoundingClientRect(); return {x:r.left + r.width/2, y:r.top + r.height/2}; }
+  function go(){
+    tag.getAnimations().forEach(function(a){ a.cancel(); });
+    var a = mid(own), t = mid(tag), b = bag.getBoundingClientRect(), dx = a.x - t.x, dy = a.y - t.y;
+    tag.animate([
+      {translate:dx + 'px ' + dy + 'px', scale:.3, opacity:0, easing:OUT},
+      {translate:dx + 'px ' + dy + 'px', scale:1.25, opacity:1, offset:.3, easing:'cubic-bezier(.6,0,.3,1)'},
+      {translate:(b.right - t.x + 6) + 'px 0px', scale:1, offset:.78, easing:OUT},
+      {translate:'0px 0px', scale:1}
+    ], {duration:1500});
+    bag.animate([{rotate:'0deg'}, {rotate:'4deg'}, {rotate:'-2.5deg'}, {rotate:'0deg'}], {duration:700, delay:1130, easing:'ease-in-out'});
+    if(tail) tail.animate([{translate:'0 0'}, {translate:'0 -10px'}, {translate:'0 0'}], {duration:480, delay:1250, easing:'ease-in-out'});
+    if(art) art.animate([{scale:1}, {scale:1.18}, {scale:1}], {duration:480, delay:600, easing:'ease-in-out'});
+  }
+  new MutationObserver(function(){
+    var now = stage.classList.contains('linked');
+    if(now && !on) go();
+    on = now;
+  }).observe(stage, {attributes:true, attributeFilter:['class']});
+})();
+/* == phone first == */
+(function(){
+  var d = document;
+  /* the owner part of every tag gets its own ink */
+  d.querySelectorAll('#still .htag,.pbk .htag').forEach(function(t){
+    var n = t.firstChild, m = n && n.nodeType === 3 && /^(.*?)((?:der|des|meiner|von) .*)$/.exec(n.data); if(!m) return;
+    var s = d.createElement('span'); s.className = 'own'; s.textContent = m[2]; n.data = m[1]; t.insertBefore(s, n.nextSibling);
+  });
+  function start(){
+    var G = window.gsap; if(!G || !window.ScrollTrigger) return;
+    G.matchMedia().add('(prefers-reduced-motion: no-preference)', function(){
+      /* first screen: the room, then the tags drop in on their strings one by one */
+      G.fromTo('.room img', {scale:1.12}, {scale:1, transformOrigin:'60% 40%', duration:1.6, ease:'power3.out'});
+      var tags = G.utils.toArray('#still .htag');
+      G.fromTo(tags, {y:-150, autoAlpha:0}, {y:0, autoAlpha:1, duration:.95, ease:'bounce.out', stagger:.16, delay:.25});
+      G.fromTo('.crate', {y:-190, rotation:-14}, {y:0, rotation:0, duration:.8, ease:'bounce.out', delay:.15});
+      if(d.querySelector('.room img')) G.to('.room img', {yPercent:5, ease:'none', scrollTrigger:{trigger:'.hero', start:'top top', end:'bottom top', scrub:true}});
+      /* the same bicycle gets a new owner on every card: the tag swings like a pendulum and settles */
+      G.utils.toArray('.pbk').forEach(function(b){
+        var t = b.querySelector('.htag'), tl = G.timeline({scrollTrigger:{trigger:b, start:'top 74%', toggleActions:'play none none reset'}});
+        tl.fromTo(t, {y:-210, rotation:34, transformOrigin:'50% -19px'}, {y:0, duration:.55, ease:'power2.in'})
+          .to(t, {rotation:0, duration:2.1, ease:'elastic.out(1.1,.22)'}, .42);
+      });
+      /* boxes are put on the shelves */
+      G.utils.toArray('.stop .tile em').forEach(function(e, i){ G.from(e, {autoAlpha:0, y:10, duration:.35, delay:.4 + (i % 3)*.07, scrollTrigger:{trigger:e.parentNode, start:'top 90%', once:true}}); });
+    });
+  }
+  d.readyState === 'loading' ? d.addEventListener('DOMContentLoaded', start) : start();
+})();
+/* == end phone first == */
+</script>
 </body>
 </html>
